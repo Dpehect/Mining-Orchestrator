@@ -1,0 +1,10 @@
+# Havuz örnekleri. Gerçek kullanımda güncel pool adreslerini koy.
+pools:
+  cpu:
+    - name: "RandomX Pool 1"
+      url: "pool.randomx.example:3333"
+      coin: "monero"
+  gpu:
+    - name: "Ethash Pool 1"
+      url: "eu1.etherpool.example:4444"
+      coin: "ethereum"

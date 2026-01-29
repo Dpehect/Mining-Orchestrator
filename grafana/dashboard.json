@@ -1,0 +1,14 @@
+{
+  "dashboard": {
+    "id": null,
+    "title": "Mining Orchestrator - Overview",
+    "panels": [
+      {
+        "type": "text",
+        "title": "Status",
+        "gridPos": {"x": 0, "y": 0, "w": 24, "h": 3},
+        "options": {"content": "Bu dashboard örnektir. Prometheus metrikleri entegre edilebilir."}
+      }
+    ]
+  }
+}

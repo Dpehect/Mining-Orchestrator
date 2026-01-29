@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Mining Orchestrator - Status</title>
+</head>
+<body>
+  <h1>Mining Orchestrator - Status</h1>
+  <p>Basit dashboard. /status endpoint'ini kullanarak verileri çekin.</p>
+  <pre id="status">Yükleniyor...</pre>
+  <script>
+    fetch('/status').then(r=>r.json()).then(d=>document.getElementById('status').textContent = JSON.stringify(d, null, 2)).catch(e=>document.getElementById('status').textContent = e)
+  </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+# Genel konfigürasyon
+power_cost_per_kwh: 0.80  # TL/kWh - kendi elektrik maliyetini gir
+benchmark:
+  duration_seconds: 120
+  repeat: 2
+orchestrator:
+  eval_interval_seconds: 3600
+  max_cpu_temp_c: 85
+  max_gpu_temp_c: 85
+  safe_shutdown_temp_c: 95
+miners:
+  xmrig:
+    path: "C:/miners/xmrig/xmrig.exe"
+    args: "-o {pool} -u {wallet} -k"
+  trex:
+    path: "C:/miners/t-rex/t-rex.exe"
+    args: "-a {algo} -o {pool} -u {wallet}"
+logging:
+  level: INFO
+  file: logs/miner_orchestrator.log
+monitor:
+  http_port: 8080
+  prometheus_enabled: true
+  prometheus_port: 8000
+safety:
+  enable_undervolt: false
+  allow_overclock: false

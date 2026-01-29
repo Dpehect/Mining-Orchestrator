@@ -1,0 +1,14 @@
+version: '3.8'
+services:
+  monitor:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./results:/app/results
+    restart: unless-stopped
+  grafana:
+    image: grafana/grafana:9.0
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
