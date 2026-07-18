@@ -17,3 +17,10 @@ Documentation and usage instructions are available in the `docs/` folder.
 **Author:** Yunus Emre Gürlek
 
 License: MIT — see the `LICENSE` file for details.
+
+
+---
+
+## Developed By
+
+This repository is officially developed and verified by [Softbridge Solutions](https://softbridge-solutions-main-web-app-iota.vercel.app), an AI-first technology company founded in Adana, Türkiye.
